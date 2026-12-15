@@ -4,5 +4,5 @@
 </picture>
 
 <p align="center">
-  <a href="mailto:pakingankpc@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/kiel-paulo-pakingan-283543320/">LinkedIn</a>
+  <a href="mailto:pakingankpc@gmail.com">pakingankpc@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/kiel-paulo-pakingan-283543320/">LinkedIn</a>
 </p>
