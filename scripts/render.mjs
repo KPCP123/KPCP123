@@ -46,7 +46,7 @@ export function render(stats, { animated = true } = {}) {
   const command = text(174, 36, './fetch.sh', 'green') + text(284, 36, '-u KPCP123');
   const intro = "Hey, I'm Kiel, a student from the Philippines.";
   const bio = 'I like building new things and tinkering with Linux.';
-  const last = '# Still learning, always tinkering.';
+  const last = '# Still learning...';
   const info = [
     ['School', 'Cavite State University - Main Campus'],
     ['Role', 'Relation and Communications Officer'],

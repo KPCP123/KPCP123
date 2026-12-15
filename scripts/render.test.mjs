@@ -37,7 +37,7 @@ test('reveals the command before rows and leaves readable content without motion
   const svg = render(stats);
   assert.match(svg, /@media\s*\(prefers-reduced-motion:\s*no-preference\)/);
   assert.match(svg, /steps\(21\)/);
-  assert.match(svg, /# Still learning, always tinkering\./);
+  assert.match(svg, /# Still learning...\./);
   assert.doesNotMatch(svg, /<script|<foreignObject|<image|opacity="0"/);
   const times = [...svg.matchAll(/class="line" style="animation-delay:(\d+)ms/g)].map(m => Number(m[1]));
   assert.ok(times.length >= 20 && times[0] >= 1150 && times.at(-1) < 4000);
